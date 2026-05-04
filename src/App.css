@@ -15,4 +15,91 @@ body{
   margin: auto;
 
 }
-header
+header{
+  text-align: center;
+  margin-bottom: 32px;
+  padding-top: 20px;
+
+}
+h1{
+  font-size:32px;
+  font-weight:750;
+  letter-spacing: 1px;
+  color:#ffffff;
+
+}
+.subtitle{
+  font-size:18px;
+  color:#888;
+  margin-top:8px;
+}
+.form{
+  display:flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.add-movie{
+  padding: 12px 20px;
+  background-color: #ffffff;
+  color: #0d0d0d;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+.list{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.card{
+  background-color: #1a1a1a;
+  padding: 16px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.genre {
+  background-color: #2a2a2a;
+  color: #aaa;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.year {
+  color: #666;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.card button {
+  padding: 7px 16px;
+  background-color: transparent;
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d33;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+
+}
+
+.card button:hover {
+  background-color: #ff4d4d22;
+}
