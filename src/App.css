@@ -1,0 +1,18 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0d0d0d;
+  color:#f0f0f0;
+  padding: 20px;
+
+}
+.app{
+  max-width: 650px;
+  margin: auto;
+
+}
+header
